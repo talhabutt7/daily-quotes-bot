@@ -9153,3 +9153,4 @@
 "Friends ask you questions; enemies question you." — Criss Jami
 "If you aren't sure which way to do something, do it both ways and see which works better." — John Carmack
 "The secret to success is to know something nobody else knows." — David Brinkley
+"Default fallback quote" — Assistant
