@@ -9154,3 +9154,4 @@
 "If you aren't sure which way to do something, do it both ways and see which works better." — John Carmack
 "The secret to success is to know something nobody else knows." — David Brinkley
 "Default fallback quote" — Assistant
+"It is better to disappoint people with the truth than to appease them with a lie." — Simon Sinek
