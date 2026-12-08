@@ -9151,3 +9151,4 @@
 "Hope is a waking dream." — Aristotle
 "Ripe fruit falls by itself - but it doesn't fall in your mouth." — Chinese Proverb
 "Friends ask you questions; enemies question you." — Criss Jami
+"If you aren't sure which way to do something, do it both ways and see which works better." — John Carmack
