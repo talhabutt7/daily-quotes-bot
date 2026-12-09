@@ -9172,3 +9172,4 @@
 "Default fallback quote" — Assistant
 "Default fallback quote" — Assistant
 "We don't stop playing because we grow old; we grow old because we stop playing." — George Bernard Shaw
+"Tradition is the illusion of permanence." — Woody Allen
