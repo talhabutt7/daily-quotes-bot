@@ -9179,3 +9179,4 @@
 "Default fallback quote" — Assistant
 "The best way to find yourself is to lose yourself in the service of others." — Mahatma Gandhi
 "Default fallback quote" — Assistant
+"We don't stop playing because we grow old; we grow old because we stop playing." — George Bernard Shaw
