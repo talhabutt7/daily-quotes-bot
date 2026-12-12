@@ -9224,3 +9224,4 @@
 "Be courteous to all, but intimate with few, and let those few be well tried before you give them your confidence." — George Washington
 "Be as fluid as water, do not give your enemies anything solid to attack." — Robert Greene
 "Default fallback quote" — Assistant
+"Default fallback quote" — Assistant
