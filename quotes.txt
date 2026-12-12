@@ -9223,3 +9223,4 @@
 "If you are depressed, you are living in the past. If you are anxious, you are living in the future. if you are at peace, you are living in the present." — Lao Tzu
 "Be courteous to all, but intimate with few, and let those few be well tried before you give them your confidence." — George Washington
 "Be as fluid as water, do not give your enemies anything solid to attack." — Robert Greene
+"Default fallback quote" — Assistant
