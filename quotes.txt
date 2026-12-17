@@ -9336,3 +9336,4 @@
 "Magic is believing in yourself, if you can do that, you can make anything happen." — Johann Wolfgang von Goethe
 "Default fallback quote" — Assistant
 "A very little key will open a very heavy door." — Charles Dickens
+"Be the change that you want to see in the world." — Mahatma Gandhi
